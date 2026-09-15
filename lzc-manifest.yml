@@ -13,8 +13,8 @@ application:
       backend: http://host.lzcapp:30001/
 services:
   ech-workerd:
-    # upstream: docker.io/czyt/ech-workerd:v1.2.15
-    image: docker.1ms.run/czyt/ech-workerd:v1.2.15
+    # upstream: docker.io/czyt/ech-workerd:v1.3.0
+    image: docker.1ms.run/czyt/ech-workerd:v1.3.0
     network_mode: host
     user: root
     environment:
